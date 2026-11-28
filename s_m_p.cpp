@@ -302,7 +302,7 @@ int main()
             "localhost",
             33060,
             "root",
-            "12345"
+            "USE_YOUR_PASSWORD_HERE"
         );
 
         cout << "Database Connected Successfully!\n";
@@ -398,5 +398,5 @@ int main()
     }
 
     return 0;
-    
+
 }
